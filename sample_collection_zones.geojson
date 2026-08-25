@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zone Démo Nord",
+        "code": "ZN-01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.62,
+              45.565
+            ],
+            [
+              -73.605,
+              45.565
+            ],
+            [
+              -73.605,
+              45.575
+            ],
+            [
+              -73.62,
+              45.575
+            ],
+            [
+              -73.62,
+              45.565
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

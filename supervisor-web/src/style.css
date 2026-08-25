@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#eef2f6;color:#17202a}
+header{height:64px;background:#123b5d;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 22px}
+header div{display:flex;gap:14px;align-items:center}header span{font-size:13px;opacity:.8}button{border:0;border-radius:7px;padding:10px 13px;background:#123b5d;color:white;cursor:pointer}
+header button{background:white;color:#123b5d}main{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 64px)}
+aside{background:white;border-right:1px solid #d9e0e7;padding:18px}nav{display:grid;gap:7px}nav button{text-align:left;background:#f2f5f8;color:#213547}
+section{padding:22px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards article,.panel{background:white;border:1px solid #dce2e8;border-radius:10px;padding:16px}
+.cards strong{font-size:28px;display:block}.cards span{color:#667085}.grid{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:16px}.placeholder{height:430px;background:#e7edf2;border-radius:8px;display:grid;place-items:center;color:#667085}
+.event{padding:8px;border-bottom:1px solid #eee;font-size:12px}
+@media(max-width:850px){main{grid-template-columns:1fr}aside{display:none}.cards,.grid{grid-template-columns:1fr}}
+
+label{display:block;font-size:12px;font-weight:700;margin-top:10px}
+input{width:100%;padding:9px;border:1px solid #d6dde5;border-radius:7px;margin-top:4px}
+hr{border:0;border-top:1px solid #e3e7eb;margin:18px 0}
+.routeCard{border:1px solid #dce2e8;border-radius:8px;padding:10px;margin-bottom:9px}
+.routeCard>b{display:block;margin-bottom:5px}.routeCard>span{display:inline-block;background:#eef3f7;padding:3px 7px;border-radius:10px;font-size:11px;margin-right:4px}
+.routeCard>div{font-size:12px;margin-top:8px}
+
+.login{max-width:360px;margin:80px auto;background:white;padding:22px;border-radius:12px;display:grid;gap:10px}
+.login input{padding:10px;border:1px solid #d6dde5;border-radius:7px}.mini{font-size:12px;padding:7px 0;border-bottom:1px solid #eee}.mapWrap{padding:0;overflow:hidden}
+
+.tinyDanger{background:#a61b1b;padding:4px 7px;font-size:10px;margin-left:5px}
+
+.reportBox{background:#eef7f1;border:1px solid #cfe3d5;padding:12px;border-radius:8px;margin:10px 0;line-height:1.6}

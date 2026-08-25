@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: recycleroute
+      POSTGRES_USER: recycleroute
+      POSTGRES_PASSWORD: recycleroute
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/data/postgis_init.sql:/docker-entrypoint-initdb.d/10-postgis-init.sql:ro
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://recycleroute:recycleroute@db:5432/recycleroute
+      REDIS_URL: redis://redis:6379/0
+      JWT_SECRET: change-me
+    depends_on:
+      - db
+      - redis
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
